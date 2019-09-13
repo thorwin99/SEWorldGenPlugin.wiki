@@ -9,4 +9,4 @@ To install the plugin, download the .dll file. Then go to your Space Engineers i
 
 ## Usage
 
-The usage of the Plugin is currently really easy, but limited. Once you create any world, or load a world, it will generate a system based on all planets loaded with the world, which includes modded planets as well. If you set the asteroid density to none, the plugin will generate aasteroid belts and rings. Currently, if you dont want to have a system generated, you have to disable the plugin before launching space engineers. I will try to make that easier with a toggle in game.
+The usage of the Plugin is currently really easy, but limited. Once you create any world, or load a world, it will generate a system based on all planets loaded with the world, which includes modded planets as well. If you set the asteroid density to none, the plugin will generate asteroid belts and rings. Currently, if you don't want to have a system generated, you have to disable the plugin before launching space engineers. I will try to make that easier with a toggle in game.
