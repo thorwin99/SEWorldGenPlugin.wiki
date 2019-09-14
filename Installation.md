@@ -1,0 +1,3 @@
+# Installation
+
+## Singleplayer / Local
