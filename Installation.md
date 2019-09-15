@@ -13,6 +13,12 @@ to it. With that, the game will be launched with the plugin installed.
 For the dedicated server, you simply download the plugin .dll file and copy it to a location you like.
 If you have the configuration manager open, go to the plugins tab, press add and add the plugin .dll.
 
+# Troubleshooting
+
+## Crash on startup
+
+Some people encounter an issue on startup, that the game crashes, when this plugn is loaded. A fix for that is to rightclick the .dll and go into properties, and there unblock it. The field for that is at the bottom of the properties window.
+
 ## Torch Server
 
 For Torch it is different. You either can copy the configuration of a dedicated server, where you added the plugin into the Instance folder of your Torch server, or you can edit the "SpaceEngineers-Dedicated.cfg" file there and add 
