@@ -10,4 +10,4 @@ to it. With that, the game will be launched with the plugin installed.
 
 ## Dedicated Server
 
-This is currently not recommended and will be added once it fully works
+Coming soon
