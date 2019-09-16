@@ -1,0 +1,37 @@
+The configuration file can be found in `%appdata%\SpaceEngineers\Storage` and is called `SEWorldGenPlugin.xml`. On a dedicated server it is located within the `Storage` folder of the server, and on a Torch server it is located in the `Storage` folder within the `Instance` folder. It will be generated, after you first start and close the game, with the plugin loaded, since it only loads the configuration at start.
+
+The configuration has the following entries:
+
+* `Enable` Can be true or false and determines, if the plugin should be used.
+
+### GeneratorSettings
+
+* `MinObjectsInSystem` Has to be greater than 0 and smaller than `MaxObjectsInSystem`. Determines the minimum amount of objects inside the system.
+
+* `MaxObjectsInSystem` Has to be larger than `MinObjectsInSystem` and determines the maximum amount of objects in the system.
+
+* `MinOrbitDistance` Greater than 0 and smaller than `MaxOrbitDistance`. Determines the minimum distance between the orbits of objects in metres
+
+* `MaxOrbitDistance` Greater than `MinOrbitDistance` and determines the maximum distance between the orbits of two objects in metres.
+
+### PlanetSettings
+
+* `SizeMultiplier` Greater than 0. Multiplier of planet size in regards to vanilla planets, where 1g Surface gravitation equals 120km radius Planet.
+
+* `PlanetSizeCap` The largest size a planet can be, in metres and must be greater than zero.
+
+* `MoonProbability`Propability of moons to spawn around a planet, between 0 and 1.
+
+### RingSettings
+
+* `MinPlanetRingWidth` The minimum width of a ring around a planet in metres. Must be greater than zero
+
+* `MaxPlanetRingWidth` The maxnimum width of a ring around a planet in metres. Must be greater than `MinPlanetRingWidth`
+
+### BeltSettings
+
+* `MinBeltHeight` The minimum height of a system belt in metres. Must be larger than zero.
+
+* `MaxBeltHeight` The maximum height of a belt in metres, must be larger than `MinBeltHeight`
+
+* `BeltProbability` The propability to spawn a belt every 6th planet, must be between 0 and 1.
