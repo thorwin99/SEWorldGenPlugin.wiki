@@ -15,7 +15,7 @@ If you have the configuration manager open, go to the plugins tab, press add and
 
 ## Torch Server
 
-For Torch it is different. You either can copy the configuration of a dedicated server, where you added the plugin into the Instance folder of your Torch server, or you can edit the "SpaceEngineers-Dedicated.cfg" file there and add 
+For Torch it is different. You can either copy the configuration of a dedicated server, where you added the plugin into the Instance folder of your Torch server, or you can edit the "SpaceEngineers-Dedicated.cfg" file there and add 
 
 `<string>Path\To\Plugin.dll</string>`
 
