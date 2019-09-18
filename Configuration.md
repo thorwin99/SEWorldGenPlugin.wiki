@@ -30,6 +30,8 @@ The configuration has the following entries:
 
 ### BeltSettings
 
+The belt height values determine, in what range the height of a belt can be. The width is dependent on the height and cant be changed.
+
 * `MinBeltHeight` The minimum height of a system belt in metres. Must be larger than zero.
 
 * `MaxBeltHeight` The maximum height of a belt in metres, must be larger than `MinBeltHeight`
