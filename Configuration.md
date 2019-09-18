@@ -1,4 +1,4 @@
-The configuration file can be found in `%appdata%\SpaceEngineers\Storage` and is called `SEWorldGenPlugin.xml`. On a dedicated server it is located within the `Storage` folder of the server, and on a Torch server it is located in the `Storage` folder within the `Instance` folder. It will be generated, after you first start and close the game, with the plugin loaded, since it only loads the configuration at start.
+The configuration file can be found in `%appdata%\SpaceEngineers\Storage` and is called `SEWorldGenPlugin.xml`. On a dedicated server it is located within the `Storage` folder of the server, and on a Torch server it is located in the `Storage` folder within the `Instance` folder. It will be generated, after you first start and close the game, with the plugin loaded, since it only loads the configuration at start. Editing the file after world creation wont change anything in the world, only in newly created ones.
 
 The configuration has the following entries:
 
