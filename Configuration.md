@@ -26,7 +26,9 @@ The configuration has the following entries:
 
 * `MinPlanetRingWidth` The minimum width of a ring around a planet in metres. Must be greater than zero
 
-* `MaxPlanetRingWidth` The maxnimum width of a ring around a planet in metres. Must be greater than `MinPlanetRingWidth`
+* `MaxPlanetRingWidth` The maximum width of a ring around a planet in metres. Must be greater than `MinPlanetRingWidth`
+
+* `PlanetRingProbability` The probability an asteroid ring will spawn around a planet. Has to be between 0 and 1
 
 ### BeltSettings
 
