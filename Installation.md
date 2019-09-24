@@ -10,8 +10,6 @@ to it. With that, the game will be launched with the plugin installed.
 
 ## Dedicated Server
 
-Though still not recommended, butif you want, you can try to use it on a dedicated server, but be aware that there might be issues, because i couldnt test it enough on dedicated servers and every help is appreciated.
-
 For the dedicated server, you simply download the plugin .dll file and copy it to a location you like.
 If you have the configuration manager open, go to the plugins tab, press add and add the plugin .dll.
 
