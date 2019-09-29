@@ -22,6 +22,10 @@ The configuration has the following entries:
 
 * `MoonProbability`Propability of moons to spawn around a planet, between 0 and 1.
 
+* `ShowPlanetGPS` If Planets should get a GPS marker generated, at their location.
+
+* `ShowMoonGPS` If Moons should get a GPS marker generated, at their location.
+
 ### RingSettings
 
 * `MinPlanetRingWidth` The minimum width of a ring around a planet in metres. Must be greater than zero
@@ -39,3 +43,5 @@ The belt height values determine, in what range the height of a belt can be. The
 * `MaxBeltHeight` The maximum height of a belt in metres, must be larger than `MinBeltHeight`
 
 * `BeltProbability` The propability to spawn a belt every 6th planet, must be between 0 and 1.
+
+* `ShowBeltGPS` If asteroid belts should get a gps marker generated in their orbit.
