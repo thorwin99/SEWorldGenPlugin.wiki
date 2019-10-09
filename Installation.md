@@ -27,3 +27,7 @@ into the `<Plugins></Plugins>` section of the configuration file.
 ## Crash on startup
 
 Some people encounter an issue on startup, that the game crashes, when this plugn is loaded. A fix for that is to rightclick the .dll and go into properties, and there unblock it. The field for that is at the bottom of the properties window.
+
+## Crash due to full ram
+
+This is caused by a memory leak that is present in space engineers, where it does not clean up voxel storage, that is not used.
