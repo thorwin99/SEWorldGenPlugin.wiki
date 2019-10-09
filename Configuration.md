@@ -14,6 +14,8 @@ The configuration has the following entries:
 
 * `MaxOrbitDistance` Greater than `MinOrbitDistance` and determines the maximum distance between the orbits of two objects in metres.
 
+* `AsteroidGenerator` The asteroid generator, the plugin uses. Can be `PLUGIN`, `VANILLA` or `BOTH`.
+
 ### PlanetSettings
 
 * `SizeMultiplier` Greater than 0. Multiplier of planet size in regards to vanilla planets, where 1g Surface gravitation equals 120km radius Planet.
@@ -25,6 +27,15 @@ The configuration has the following entries:
 * `ShowPlanetGPS` If Planets should get a GPS marker generated, at their location.
 
 * `ShowMoonGPS` If Moons should get a GPS marker generated, at their location.
+
+* `BlacklistedPlanets` This is a list of all blacklisted planets. Those wont be used to generate the system. To add a new planet, just add a new entry `<string>id</string>`, where id is the subtype id of the planet, found in the .sbc file of the planet. A blacklist could look like this: 
+
+```
+<BlacklistedPlanets>
+    <string>MoonTutorial</string>
+    <string>Alien</string>
+</BlacklistedPlanets>
+```
 
 ### RingSettings
 
