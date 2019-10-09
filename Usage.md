@@ -4,4 +4,4 @@ After installing the plugin you will notice a new message at the bottom of the m
 
 ## In Dedicated Server
 
-On Dedicated server the plugin has to be enabled first via the config. After that, restart the server and generate a new world. The world uses the global settings on generation, but creates a new local configuration file for the world, which you can alter.
+On Dedicated server the plugin will be enabled directly and therefore generate a system the first time you start a world. The world uses the global settings on generation, but creates a new local configuration file for the world, which you can alter.
