@@ -16,6 +16,8 @@ The configuration has the following entries:
 
 * `AsteroidGenerator` The asteroid generator, the plugin uses. Can be `PLUGIN`, `VANILLA` or `BOTH`.
 
+* `AsteroidDensity` The asteroid density of asteroid belts and asteroid rings. Has values 0 to 1, where 0 means no asteroids generated and 1 is the highest density possible. Only affects asteroid generation wit h asteroid generator `PLUGIN` or `BOTH`.
+
 ### PlanetSettings
 
 * `SizeMultiplier` Greater than 0. Multiplier of planet size in regards to vanilla planets, where 1g Surface gravitation equals 120km radius Planet.
