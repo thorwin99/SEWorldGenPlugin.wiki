@@ -6,7 +6,7 @@ To install the plugin, download the .dll file [here](https://github.com/thorwin9
 
 `-plugin "../Plugins/SEWorldGenPlugin.dll"` 
 
-to it. With that, the game will be launched with the plugin installed.
+to it. With that, the game will be launched with the plugin installed. Please look into the troubleshooting section of this page, if it crashes on the first startup.
 
 ## Dedicated Server
 
