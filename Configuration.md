@@ -39,6 +39,24 @@ The configuration has the following entries:
 </BlacklistedPlanets>
 ```
 
+* `MandatoryPlanets` This is a list of all mandatory planets. Those planets will always be generated if possible. That means, that modded planets on the list will only be generated, if they are loaded with the world. To add a new planet, just add a new entry `<string>id</string>`, where id is the subtype id of the planet, found in the .sbc file of the planet. A mandatory list could look like this: 
+
+```
+<MandatoryPlanets>
+    <string>MoonTutorial</string>
+    <string>Alien</string>
+</MandatoryPlanets>
+```
+
+* `Moons` This is a list of all planets, that will only be generated as moons of other planets. If this list is not empty, only planets in this list will be generated as moons. To add a new planet, just add a new entry `<string>id</string>`, where id is the subtype id of the planet, found in the .sbc file of the planet. A list of moons could look like this: 
+
+```
+<Moons>
+    <string>Moon</string>
+    <string>Titan</string>
+</Moons>
+```
+
 ### RingSettings
 
 * `MinPlanetRingWidth` The minimum width of a ring around a planet in metres. Must be greater than zero
