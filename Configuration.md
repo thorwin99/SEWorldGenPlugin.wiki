@@ -18,6 +18,12 @@ The configuration has the following entries:
 
 * `AsteroidDensity` The asteroid density of asteroid belts and asteroid rings. Has values 0 to 1, where 0 means no asteroids generated and 1 is the highest density possible. Only affects asteroid generation wit h asteroid generator `PLUGIN` or `BOTH`.
 
+* `SemiRandomizedGeneration` Generates every planet at least once. There wont be duplicate planets until every one was generated once. It can, however, exceed the `MaxObjectsInSystem` property, when more planets are loaded with the world.
+
+* `WorldSize` The world size the plugin uses to generate a system. No objects will be generated outside of it.
+
+* `FirstPlanetCenter` If the first planet should spawn in the center of the map and not a round it.
+
 ### PlanetSettings
 
 * `SizeMultiplier` Greater than 0. Multiplier of planet size in regards to vanilla planets, where 1g Surface gravitation equals 120km radius Planet.
