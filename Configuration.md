@@ -63,6 +63,15 @@ The configuration has the following entries:
 </Moons>
 ```
 
+* `GasGiants` This is a list of all planets, that will be generated as Gas Giants. Every planet in this list will be double the size, then if it was not in the list. To add a new planet, just add a new entry `<string>id</string>`, where id is the subtype id of the planet, found in the .sbc file of the planet. A list of gas giants could look like this: 
+
+```
+<GasGiants>
+    <string>GasGiant1</string>
+    <string>GasGiant2</string>
+</GasGiants>
+```
+
 ### RingSettings
 
 * `MinPlanetRingWidth` The minimum width of a ring around a planet in metres. Must be greater than zero
