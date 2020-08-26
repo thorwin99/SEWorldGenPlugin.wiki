@@ -24,6 +24,12 @@ The configuration has the following entries:
 
 * `FirstPlanetCenter` If the first planet should spawn in the center of the map and not a round it.
 
+* `UseVanillaPlanets` If the plugin should use vanilla planets. Default is true, can be set to false to create modded planet only worlds.
+
+* `PlanetsOnlyOnce` If a planet can only be generated again, if all other planets have been generated at least once.
+
+* `MoonsOnlyOnce` If a moon can only be generated again, if all other moons have been generated at least once.
+
 ### PlanetSettings
 
 * `SizeMultiplier` Greater than 0. Multiplier of planet size in regards to vanilla planets, where 1g Surface gravitation equals 120km radius Planet.
