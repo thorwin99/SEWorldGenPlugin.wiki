@@ -42,6 +42,10 @@ The configuration has the following entries:
 
 * `ShowMoonGPS` If Moons should get a GPS marker generated, at their location.
 
+* `PlanetNameFormat` The name format for Planets. Valid tags are [ObjectNumber], [ObjectNumberGreek], [ObjectId]. ObjectId is the planets definition id, ObjectNumberGreek is the normal ObjectNumber just shown as a greek letter.
+
+* `MoonNameFormat` The name format for Moon. Valid tags are [ObjectNumber], [ObjectNumberGreek], [ObjectId]. ObjectId is the planets definition id, ObjectNumberGreek is the normal ObjectNumber just shown as a greek letter.
+
 * `BlacklistedPlanets` This is a list of all blacklisted planets. Those wont be used to generate the system. To add a new planet, just add a new entry `<string>id</string>`, where id is the subtype id of the planet, found in the .sbc file of the planet. A blacklist could look like this: 
 
 ```
@@ -97,3 +101,5 @@ The belt height values determine, in what range the height of a belt can be. The
 * `BeltProbability` The propability to spawn a belt every 6th planet, must be between 0 and 1.
 
 * `ShowBeltGPS` If asteroid belts should get a gps marker generated in their orbit.
+
+* `BeltNameFormat` The name format for Belt. Valid tags are [ObjectNumber], [ObjectNumberGreek], [ObjectId]. ObjectId is the planets definition id, ObjectNumberGreek is the normal ObjectNumber just shown as a greek letter.
