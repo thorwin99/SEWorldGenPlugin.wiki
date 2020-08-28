@@ -109,6 +109,7 @@ The belt height values determine, in what range the height of a belt can be. The
 The name formats can be any text, that can include some of the tags below. The table lists all available tags and for what objects they are available.
 An example planet name format would be: Planet [ObjectNumber] - [ObjectId]
 All tags have to be enclosed in [] brackets, so the plugin recognises them as such.
+These naming options can only be set in the gloab configuration file and will affect all worlds with the plugin enabled.
 
 Option           |Planet|Moon|Belt|Description
 -----------------|:----:|:--:|:--:|-----------
