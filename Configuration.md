@@ -44,7 +44,7 @@ The configuration has the following entries:
 
 * `PlanetNameFormat` The name format for Planets. Valid tags are [ObjectNumber], [ObjectNumberGreek], [ObjectId]. ObjectId is the planets definition id, ObjectNumberGreek is the normal ObjectNumber just shown as a greek letter.
 
-* `MoonNameFormat` The name format for Moon. Valid tags are [ObjectNumber], [ObjectNumberGreek], [ObjectId]. ObjectId is the planets definition id, ObjectNumberGreek is the normal ObjectNumber just shown as a greek letter.
+* `MoonNameFormat` The name format for Moon. Valid tags are [ObjectNumber], [ObjectNumberGreek], [ObjectId], [PlanetName]. ObjectId is the moons definition id, ObjectNumberGreek is the normal ObjectNumber just shown as a greek letter, and PlanetName is the name of the planet, the moon orbits.
 
 * `BlacklistedPlanets` This is a list of all blacklisted planets. Those wont be used to generate the system. To add a new planet, just add a new entry `<string>id</string>`, where id is the subtype id of the planet, found in the .sbc file of the planet. A blacklist could look like this: 
 
