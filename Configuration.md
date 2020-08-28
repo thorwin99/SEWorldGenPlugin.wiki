@@ -42,9 +42,9 @@ The configuration has the following entries:
 
 * `ShowMoonGPS` If Moons should get a GPS marker generated, at their location.
 
-* `PlanetNameFormat` The name format for Planets. Valid tags are [ObjectNumber], [ObjectNumberGreek], [ObjectId]. ObjectId is the planets definition id, ObjectNumberGreek is the normal ObjectNumber just shown as a greek letter.
+* `PlanetNameFormat` The name format for Planets. For more info look in the [Format section](https://github.com/thorwin99/SEWorldGenPlugin/wiki/Configuration#name-formats-options)
 
-* `MoonNameFormat` The name format for Moon. Valid tags are [ObjectNumber], [ObjectNumberGreek], [ObjectId], [PlanetName]. ObjectId is the moons definition id, ObjectNumberGreek is the normal ObjectNumber just shown as a greek letter, and PlanetName is the name of the planet, the moon orbits, also using the PlanetNameFormat.
+* `MoonNameFormat` The name format for Moon. For more info look in the [Format section](https://github.com/thorwin99/SEWorldGenPlugin/wiki/Configuration#name-formats-options)
 
 * `BlacklistedPlanets` This is a list of all blacklisted planets. Those wont be used to generate the system. To add a new planet, just add a new entry `<string>id</string>`, where id is the subtype id of the planet, found in the .sbc file of the planet. A blacklist could look like this: 
 
@@ -102,9 +102,13 @@ The belt height values determine, in what range the height of a belt can be. The
 
 * `ShowBeltGPS` If asteroid belts should get a gps marker generated in their orbit.
 
-* `BeltNameFormat` The name format for Belt. For more info look in the 
+* `BeltNameFormat` The name format for Belt. For more info look in the [Format section](https://github.com/thorwin99/SEWorldGenPlugin/wiki/Configuration#name-formats-options)
 
 ## Name formats options
+
+The name formats can be any text, that can include some of the tags below. The table lists all available tags and for what objects they are available.
+An example planet name format would be: Planet [ObjectNumber] - [ObjectId]
+All tags have to be enclosed in [] brackets, so the plugin recognises them as such.
 
 Option           |Planet|Moon|Belt|Description
 -----------------|:----:|:--:|:--:|-----------
