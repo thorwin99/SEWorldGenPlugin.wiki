@@ -115,6 +115,7 @@ Option           |Planet|Moon|Belt|Description
 -----------------|:----:|:--:|:--:|-----------
 ObjectNumber     |X     |X   |X   |The place, the object is at in reference to the parent object. For planets and belts that would be the system, for moons the planet
 ObjectNumberGreek|X     |X   |X   |The same as ObjectNumber, just as a greek letter
+ObjectNumberRoman|X     |X   |X   |The same as ObjectNumber, just as a Roman number
 ObjectLetterLower|X     |X   |X   |The same as object number, just as a lower case latin letter
 ObjectLetterUpper|X     |X   |X   |The same as object number, just as an upper case latin letter
 ObjectId         |X     |X   |    |The definition id of the object
