@@ -102,4 +102,15 @@ The belt height values determine, in what range the height of a belt can be. The
 
 * `ShowBeltGPS` If asteroid belts should get a gps marker generated in their orbit.
 
-* `BeltNameFormat` The name format for Belt. Valid tags are [ObjectNumber], [ObjectNumberGreek]. ObjectNumberGreek is the normal ObjectNumber just shown as a greek letter.
+* `BeltNameFormat` The name format for Belt. For more info look in the 
+
+## Name formats options
+
+Option           |Planet|Moon|Belt|Description
+-----------------|:----:|:--:|:--:|-----------
+ObjectNumber     |X     |X   |X   |The place, the object is at in reference to the parent object. For planets and belts that would be the system, for moons the planet
+ObjectNumberGreek|X     |X   |X   |The same as ObjectNumber, just as a greek letter
+ObjectLetterLower|X     |X   |X   |The same as object number, just as a lower case latin letter
+ObjectLetterUpper|X     |X   |X   |The same as object number, just as an upper case latin letter
+ObjectId         |X     |X   |    |The definition id of the object
+MoonPlanetName   |      |X   |    |The parent planets name using its naming scheme
