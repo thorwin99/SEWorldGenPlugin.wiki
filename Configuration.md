@@ -120,3 +120,7 @@ ObjectLetterLower|X     |X   |X   |The same as object number, just as a lower ca
 ObjectLetterUpper|X     |X   |X   |The same as object number, just as an upper case latin letter
 ObjectId         |X     |X   |    |The definition id of the object
 MoonPlanetName   |      |X   |    |The parent planets name using its naming scheme
+
+## Troubleshooting
+
+* If your plugin world settings dont seem to apply, you may try to look into the template world folder of SE. It is located in the Content folder of the SE installation and named Customworlds. Go into the template you tried to use and if there is a Storage folder delete it. Sometimes, the plugin saves configs there, which is a bug, and causes SE to load that config file
