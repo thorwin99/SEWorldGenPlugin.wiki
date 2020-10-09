@@ -110,7 +110,7 @@ The name formats can be any text, that can include some of the tags below. The t
 An example planet name format would be: Planet [ObjectNumber] - [ObjectId]
 All tags have to be enclosed in [] brackets, so the plugin recognises them as such.
 These naming options can only be set in the gloab configuration file and will affect all worlds with the plugin enabled.
-You can not use the following symbols in the naming scheme: < > : " / \ | ? *
+You can not use the following symbols in the naming scheme: < > : " / \ | ? * [ ]
 
 Option           |Planet|Moon|Belt|Description
 -----------------|:----:|:--:|:--:|-----------
