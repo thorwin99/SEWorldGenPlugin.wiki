@@ -10,6 +10,8 @@ to it. With that, the game will be launched with the plugin installed. Please lo
 
 ## Dedicated Server
 
+**For some reason the dedicated server does not add plugins anymore which seems like a bug.**
+
 For the dedicated server, you simply download the plugin .dll file and copy it to a location you like.
 If you have the configuration manager open, go to the plugins tab, press add and add the plugin .dll.
 After starting the server the first time, the plugin will generate a configuration file. You have to enable the plugin in the configuration file to use it. Please visit the [configuration](https://github.com/thorwin99/SEWorldGenPlugin/wiki/Configuration) page for more information.
