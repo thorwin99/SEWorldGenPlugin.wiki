@@ -18,7 +18,7 @@ After starting the server the first time, the plugin will generate a configurati
 
 ## Torch Server
 
-For Torch it is different. You can either copy the configuration of a dedicated server, where you added the plugin into the Instance folder of your Torch server, or you can edit the "SpaceEngineers-Dedicated.cfg" file there and add 
+For Torch it is different. You can either copy the configuration of a dedicated server, where you added the plugin into the Instance folder of your Torch server, or you can edit the "SpaceEngineers-Dedicated.cfg" file in the instance folder of torch and add 
 
 `<string>Path\To\Plugin.dll</string>`
 
