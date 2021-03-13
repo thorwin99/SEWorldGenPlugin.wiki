@@ -14,15 +14,17 @@ to it. With that, the game will be launched with the plugin installed. Please lo
 
 For the dedicated server, you simply download the plugin .dll file and copy it to a location you like.
 If you have the configuration manager open, go to the plugins tab, press add and add the plugin .dll.
+If that does nothing, please go to ``%appdata%/SpaceEngineersDedicated/'`` and search for the ``SpaceEngineers-Dedicated.cfg`` and follow the same steps listed in the Torch Server section below, to add the plugin to the file. The dedicated server program needs to be closed for this.
+
 After starting the server the first time, the plugin will generate a configuration file. You have to enable the plugin in the configuration file to use it. Please visit the [configuration](https://github.com/thorwin99/SEWorldGenPlugin/wiki/Configuration) page for more information.
 
 ## Torch Server
 
-For Torch it is different. You can either copy the configuration of a dedicated server, where you added the plugin into the Instance folder of your Torch server, or you can edit the "SpaceEngineers-Dedicated.cfg" file in the instance folder of torch and add 
+For Torch it is different. You can either copy the configuration of a dedicated server, where you added the plugin into the Instance folder of your Torch server, or you can edit the ``SpaceEngineers-Dedicated.cfg`` file in the instance folder of torch and add 
 
 `<string>Path\To\Plugin.dll</string>`
 
-into the `<Plugins></Plugins>` section of the configuration file.
+into the `<Plugins></Plugins>` section of the configuration file. The Torch program and the server needs to be closed for it to apply. After adding the plugin, you would need to enable it per world as described in [Configuration](https://github.com/thorwin99/SEWorldGenPlugin/wiki/Configuration)
 
 # Troubleshooting
 
