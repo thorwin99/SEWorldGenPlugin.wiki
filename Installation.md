@@ -28,10 +28,4 @@ into the `<Plugins></Plugins>` section of the configuration file. The Torch prog
 
 # Troubleshooting
 
-## Crash on startup
-
-Some people encounter an issue on startup, that the game crashes, when this plugin is loaded. A fix for that is to right click the .dll and go into properties, and there unblock it. The field for that is at the bottom of the properties window.
-
-## Crash due to full ram
-
-This is probably caused by a memory leak that is present in space engineers, where it does not clean up voxel storage, that was closed or deleted. It only happens, because the plugin uses a much higher density for asteroid rings and fields by default. However, you can set the density in the configuration or in the world settings of the plugin.
+For troubleshooting please refer to the [Troubleshooting page](https://github.com/thorwin99/SEWorldGenPlugin/wiki/Troubleshooting)
