@@ -1,6 +1,7 @@
 # Introduction
 
-The configuration of the plugin is split up into 2 configuration files. The global configuration file, located at `%appdata%\SpaceEngineers\Storage\SEWorldGenPlugin.xml`, which contains settings that apply to all worlds that use the plugin. On a dedicated server it is located within the `Storage` folder of the server, and on a Torch server it is located in the `Storage` folder within the `Instance` folder. Then there is also the world settings file, that is located in the dedicated save folder of the world and is called `WorldSettings.xml`. The world settings file can also be edited ingame when choosing to create a world, or to edit the world settings like you would normally do.
+The configuration of the plugin is split up into 2 configuration files. The global configuration file, located at `%appdata%\SpaceEngineers\Storage\SEWorldGenPlugin.xml`, which contains settings that apply to all worlds that use the plugin. On a dedicated server it is located within the `Storage` folder of the server, and on a Torch server it is located in the `Storage` folder within the `Instance` folder. The global configuration can be edited ingame by going to the main menu or pause screen and pressing the settings button next to the installed version notice of the plugin at the bottom of the screen. 
+Then there is also the world settings file, that is located in the dedicated save folder of the world and is called `WorldSettings.xml`. The world settings file can also be edited ingame when choosing to create a world, or to edit the world settings like you would normally do.
 The following two sections will discuss in detail, what each configuration value means and what values it accepts.
 
 # Global configuration file
