@@ -18,6 +18,8 @@ which can replace the vanilla one or work together with it.
 
 * Works on servers without needing the clients to have the plugin installed. Can however add streaming issues due to the large amount of asteroids or planets generated.
 
+* Modded planets are supported
+
 ## Installation and usage
 
 Please go to the dedicated sections for the [installation](https://github.com/thorwin99/SEWorldGenPlugin/wiki/Installation) and [usage](https://github.com/thorwin99/SEWorldGenPlugin/wiki/Usage)
