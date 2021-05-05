@@ -104,16 +104,19 @@ This section contains the settings relevant for automatic gps creation.
 
 * `PlanetGPSMode` The GPS generation mode for planets. Valid values are:
     * `PERSISTENT` The GPS for the Planet will be generated once for every player. They can be deleted or renamed by each player for themselves and wont regenerate.
+    * `PERSISTENT_HIDDEN` Same as `PERSISTENT`, they are just hidden on the HUD by default.
     * `DISCOVERY` The gps will be generated for the player as soon as he is whithin `50000 km` range to the planet. The gps will stay as long as the player is in range and will be removed if he leaves the range. Can be reneamed, but will always regenerate.
     * `NONE` No gps will be generated.
 
 * `MoonGPSMode` The GPS generation mode for moons. Valid values are:
     * `PERSISTENT` The GPS for the moon will be generated once for every player. They can be deleted or renamed by each player for themselves and wont regenerate.
+    * `PERSISTENT_HIDDEN` Same as `PERSISTENT`, they are just hidden on the HUD by default.
     * `DISCOVERY` The gps will be generated for the player as soon as he is whithin `50000 km` range to the moon. The gps will stay as long as the player is in range and will be removed if he leaves the range. Can be reneamed, but will always regenerate.
     * `NONE` No gps will be generated.
 
 * `AsteroidGPSMode` The GPS generation mode for asteroid objects. Valid values are:
     * `PERSISTENT` The GPS for the asteroid object will be generated once for every player. They can be deleted or renamed by each player for themselves and wont regenerate.
+    * `PERSISTENT_HIDDEN` Same as `PERSISTENT`, they are just hidden on the HUD by default.
     * `DISCOVERY` The gps will be generated for the player as soon as he is whithin `5000 km` range to the asteroid object. It will always display the closest point from the player to the asteroid object. The gps will stay as long as the player is in range and will be removed if he leaves the range. Can be reneamed, but will always regenerate.
     * `NONE` No gps will be generated.
 
