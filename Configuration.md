@@ -44,7 +44,7 @@ ObjectNumberRoman|X     |X   |X   |The same as ObjectNumber, just as a Roman num
 ObjectLetterLower|X     |X   |X   |The same as object number, just as a lower case latin letter
 ObjectLetterUpper|X     |X   |X   |The same as object number, just as an upper case latin letter
 ObjectId         |X     |X   |    |The definition id of the object
-MoonPlanetName   |      |X   |    |The parent planets name using its naming scheme
+Parent Name      |      |X   |    |The parent planets name using its naming scheme
 
 # World settings
 
