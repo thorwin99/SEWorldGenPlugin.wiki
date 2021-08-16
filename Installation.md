@@ -10,7 +10,7 @@ to it. With that, the game will be launched with the plugin installed. Please lo
 
 ## Dedicated Server
 
-**For some reason the dedicated server does not add plugins anymore which seems like a bug.**
+**For some reason the dedicated server does not add plugins anymore which seems like a bug. It can potentially be solved by reinstalling your .Net runtime libraries**
 
 For the dedicated server, you simply download the plugin .dll file and copy it to a location you like.
 If you have the configuration manager open, go to the plugins tab, press add and add the plugin .dll.
