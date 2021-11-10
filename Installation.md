@@ -26,6 +26,8 @@ For Torch it is different. You can either copy the configuration of a dedicated 
 
 into the `<Plugins></Plugins>` section of the configuration file. The Torch program and the server needs to be closed for it to apply. After adding the plugin, you would need to enable it per world as described in [Configuration](https://github.com/thorwin99/SEWorldGenPlugin/wiki/Configuration)
 
+To make things a bit easier, [here](https://youtu.be/rmV7DBuk_8E) is a video that shows the torch installation process for the plugin.
+
 ## Additional libraries
 
 If you want patching enabled with the plugin, you can put the `0harmony.dll` file in the same folder as the plugin. This is not needed if you are using the PluginLoader.
