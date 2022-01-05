@@ -28,6 +28,10 @@ There are some example configuration files located [here](../blob/master/SEWorld
 
 * `EnablePatching` If the plugin is loaded with 0harmony.dll, this option enables patches for bugs, that cant be fixed, without modifing SE code. These patches are located in the Patch folder of the source code. This option wont be available in the ingame global settings for the plugin.
 
+### Current list of patches
+
+* `Asteroid jump fix` This patch fixes jumps into asteroid rings, where the game does not consider asteroids for collision when finding the final jump location. Without it, the ship could jump into asteroids.
+
 ## Name formats options
 
 The name formats can be any text, that can include some of the tags below. The table lists all available tags and for what objects they are available.
