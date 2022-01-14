@@ -28,6 +28,9 @@ into the `<Plugins></Plugins>` section of the configuration file. NOTE: The path
 
 To make things a bit easier, [here](https://youtu.be/rmV7DBuk_8E) is a video that shows the torch installation process for the plugin.
 
+There is also an auto updating script you can use to start your torch server. This script starts the server and automatically updates the plugin.
+[Script](https://github.com/thorwin99/SEWorldGenPlugin/blob/master/Scripts/StartTorchSEWGP.bat)
+
 ## Additional libraries
 
 If you want patching enabled with the plugin, you can put the `0harmony.dll` file in the same folder as the plugin. This is not needed if you are using the PluginLoader.
