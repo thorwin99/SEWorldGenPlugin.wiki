@@ -34,7 +34,7 @@ There is also an auto updating script you can use to start your torch server. Th
 ## Additional libraries
 
 If you want patching enabled with the plugin, you can put the `0harmony.dll` file in the same folder as the plugin. This is not needed if you are using the PluginLoader.
-The .dll file can currently be found [here](https://github.com/thorwin99/SEWorldGenPlugin/releases/tag/v2.1).
+The .dll file can currently be found [here](https://github.com/thorwin99/SEWorldGenPlugin/releases/latest).
 If a new version is needed, this link will be updated.
 After putting the .dll file in, patches must be enabled in the global config file.
 Patches wont harm SE in any way, they just patch some bugs, that are otherwise impossible to fix.
