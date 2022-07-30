@@ -14,7 +14,7 @@ which can replace the vanilla one or work together with it.
 
 * Custom admin menu entries to modify the generated star system or spawn new planets or asteroid objects.
 
-* Works on existing worlds
+* Works on existing worlds, just load them with your world before generating it.
 
 * Works on servers without needing the clients to have the plugin installed. Can however add streaming issues due to the large number of asteroids or planets generated.
 
