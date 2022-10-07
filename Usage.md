@@ -8,6 +8,19 @@ After succesfull installation of the plugin, the main menu will contain a small 
 
 On Dedicated server the plugin will always be disabled by default and needs to be activated on a per world basis. To do this, please refer to the [configuration](https://github.com/thorwin99/SEWorldGenPlugin/wiki/Configuration) section of the wiki.
 
+## Disabling the plugin
+
+If you disable the plugin after you have generated a world, some features will not be available anymore. For your generated worlds, only the planets will stay after disabling the plugin. The following features will not work without the plugin enabled:
+
+* Dynamic asteroid generation
+> If you did not choose to use the vanilla asteroid generator, no asteroids will be generated. Your Rings, Belts and Clusters will not contain any asteroids anymore, except those already edited by a drill or voxel hand.
+
+* Dynamic GPS generation
+> Dynamic GPSs for the systems objects will no longer generate, only the ones already generated will stay.
+
+* Star system designer
+> The star system designer admin menu will only work with the plugin enabled and active.
+
 # Plugin Contents
 
 The Plugin generates a random star system for the world. This star system can consist of various planets, moons and asteroid objects such as asteroid rings and belts. Those are called system objects. The plugin also considers modded planets for generation.
