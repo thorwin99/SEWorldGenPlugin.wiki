@@ -2,11 +2,8 @@
 
 ## Singleplayer / Local
 
-To install the plugin, download the .dll file [here](https://github.com/thorwin99/SEWorldGenPlugin/releases). There is also the [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2413918072) version, which doesn't require all these steps. Then go to your Space Engineers installation folder, by right clicking it in the Steam Library, clicking properties and then under local files, browse local files. You then want to create a new folder called 'Plugins' and copy the plugin dll into it. Now go back to Steam and into the properties of space engineers. You want to click Set launch options and add 
-
-`-plugin "../Plugins/SEWorldGenPlugin.dll"` 
-
-to it. With that, the game will be launched with the plugin installed. Please look into the troubleshooting section of this page, if it crashes on the first startup.
+The plugin has to be installed using the [plugin loader](https://github.com/sepluginloader/SpaceEngineersLauncher)
+With that installed, you can simply search for it in the plugin menu and install it.
 
 ## Dedicated Server
 
