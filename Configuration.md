@@ -1,5 +1,7 @@
 # Introduction
 
+This section is mostly for dedicated servers, as installing the plugin for your local game will give you options in SE itself to configure these settings.
+Still, it is recommended to read through these options.
 The configuration of the plugin is split up into 2 configuration files. The global configuration file, located at `%appdata%\SpaceEngineers\Storage\SEWorldGenPlugin.xml`, which contains settings that apply to all worlds that use the plugin. On a dedicated server it is located within the `Storage` folder of the server, and on a Torch server it is located in the `Storage` folder within the `Instance` folder. The global configuration can be edited ingame by going to the main menu or pause screen and pressing the settings button next to the installed version notice of the plugin at the bottom of the screen. 
 
 Then there is also the world settings file, that is located in the dedicated save folder of the world and is called `WorldSettings.xml`. The world settings file can also be edited ingame when choosing to create a world, or to edit the world settings like you would normally do.
@@ -9,6 +11,8 @@ The following two sections will discuss in detail, what each configuration value
 # Global configuration file
 
 There are some example configuration files located [here](../blob/master/SEWorldGenPlugin/Examples/Global)
+This config file can also be edited in-game, if you have the plugin installed in your SE.
+Just open the plugin settings from within the plugin menu in the main menu.
 
 * `MoonDefinitions` A list of strings that each contain the subtype id of a planet, that should be specified as a moon. Please look up the examples for more information of how they are exactly specified.
 
@@ -55,6 +59,7 @@ Parent Name      |      |X   |    |The parent planets name using its naming sche
 # World settings
 
 These are local settings that are specific to one world.
+If you have the plugin installed in your SE game, you can edit these settings on the world settings screen in-game.
 
 * `Enabled` Whether or not the plugin is enabled for this world.
 
